@@ -175,7 +175,7 @@ This work was financially supported by the Progress and Health Foundation. Minis
 
 If you use this repository, please cite as:
 
-> Martín-Rodríguez V, Enamorado-Plata A, González-Zarco MM, et al. Post-Intensive Care Syndrome (PICS) in adult survivors: A systematic review and meta-analysis of assessment tools, risk factors, and long-term outcomes. Annals of Intensive care. 2026. https://github.com/migmontal/PICS
+> Martín-Rodríguez V, Enamorado-Plata A, González-Zarco MM, et al. Post-Intensive Care Syndrome (PICS) in adult survivors: A systematic review and meta-analysis of assessment tools, risk factors, and long-term outcomes. Annals of Intensive care. 2026. DOI: 10.5281/zenodo.24604781 (https://github.com/migmontal/PICS)
 
 ---
 
