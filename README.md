@@ -39,7 +39,7 @@ This repository contains the R code necessary to **fully reproduce** the statist
 
 > "Post-Intensive Care Syndrome (PICS) in adult survivors: A systematic review and meta-analysis of assessment tools, risk factors, and long-term outcomes"
 
-**Submitted to:** Scientific Reports
+**Submitted to:** Scientific Reports (Acepted)
 
 ---
 
