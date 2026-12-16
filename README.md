@@ -40,7 +40,8 @@ This repository contains the R code necessary to **fully reproduce** the statist
 > "Post-Intensive Care Syndrome (PICS) in adult survivors: A systematic review and meta-analysis of assessment tools, risk factors, and long-term outcomes"
 
 **Submitted to:** Scientific Reports (Acepted 04/12/2026)
-
+**Cite:**
+Martín-Rodríguez, V., Enamorado-Plata, A., González-Zarco, M. Álvarez-Jurado J, Lozano-Sáez R & Montero-Alonso MA (2026). Post-intensive care syndrome (PICS) in adult survivors: a systematic review and meta-analysis of assessment tools, risk factors and long-term outcomes. Sci Rep (2026). https://doi.org/10.1038/s41598-026-83704-y.
 ---
 
 ## Contents
@@ -173,9 +174,13 @@ This work was financially supported by the Progress and Health Foundation. Minis
 
 ## Citation
 
-If you use this repository, please cite as:
+If you use this repository, please cite it as:
 
-> Martín-Rodríguez V, Enamorado-Plata A, González-Zarco MM, Álvarez-Jurado J, Lozano-Sáez R & Montero-Alonso MA (2026). Post-Intensive Care Syndrome (PICS) in adult survivors: A systematic review and meta-analysis of assessment tools, risk factors, and long-term outcomes. DOI:10.5281/zenodo.24604781 (https://github.com/migmontal/PICS)
+Martín-Rodríguez V, Enamorado-Plata A, González-Zarco MM, Álvarez-Jurado J, Lozano-Sáez R & Montero-Alonso MA (2026). Post-Intensive Care Syndrome (PICS) in adult survivors: A systematic review and meta-analysis of assessment tools, risk factors, and long-term outcomes. DOI:10.5281/zenodo.24604781 (https://github.com/migmontal/PICS)
+
+If you cite the manuscript, please cite it as:
+
+Martín-Rodríguez, V., Enamorado-Plata, A., González-Zarco, M. Álvarez-Jurado J, Lozano-Sáez R & Montero-Alonso MA (2026). Post-intensive care syndrome (PICS) in adult survivors: a systematic review and meta-analysis of assessment tools, risk factors and long-term outcomes. Sci Rep (2026). https://doi.org/10.1038/s41598-026-83704-y.
 
 ---
 
