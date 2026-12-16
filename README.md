@@ -1,6 +1,6 @@
 # Post-Intensive Care Syndrome (PICS): Systematic Review and Meta-Analysis
 
-[![DOI](https://doi.org/10.1038/s41598-026-83704-y)](https://doi.org/10.1038/s41598-026-83704-y)
+[![DOI](https://img.shields.io/badge/DOI-10.1038%2Fs41598--026--83704--y-blue)](https://doi.org/10.1038/s41598-026-83704-y)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24604781.svg)](https://doi.org/10.5281/zenodo.24604781)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
