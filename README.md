@@ -40,8 +40,8 @@ This repository contains the R code necessary to **fully reproduce** the statist
 > "Post-Intensive Care Syndrome (PICS) in adult survivors: A systematic review and meta-analysis of assessment tools, risk factors, and long-term outcomes"
 
 **Submitted to:** Scientific Reports (Acepted 04/12/2026)
-**Cite:**
-Martín-Rodríguez, V., Enamorado-Plata, A., González-Zarco, M. Álvarez-Jurado J, Lozano-Sáez R & Montero-Alonso MA (2026). Post-intensive care syndrome (PICS) in adult survivors: a systematic review and meta-analysis of assessment tools, risk factors and long-term outcomes. Sci Rep (2026). https://doi.org/10.1038/s41598-026-83704-y.
+*Cite:*
+> Martín-Rodríguez, V., Enamorado-Plata, A., González-Zarco, M. Álvarez-Jurado J, Lozano-Sáez R & Montero-Alonso MA (2026). Post-intensive care syndrome (PICS) in adult survivors: a systematic review and meta-analysis of assessment tools, risk factors and long-term outcomes. Sci Rep (2026). https://doi.org/10.1038/s41598-026-83704-y.
 ---
 
 ## Contents
