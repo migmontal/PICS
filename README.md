@@ -189,4 +189,4 @@ Martín-Rodríguez, V., Enamorado-Plata, A., González-Zarco, M. Álvarez-Jurado
 ---
 
 **Repository:** https://github.com/migmontal/PICS  
-**Last updated:** November 27, 2026
+**Last updated:** December 16, 2026
